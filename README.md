@@ -1,5 +1,7 @@
 # Critical Strike
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fcritical-strike-181717?style=flat-square&logo=github)](https://github.com/kalyan870/critical-strike) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/critical-strike) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://critical-strike.netlify.app/)
+
 <p align="center"><strong>A game project showcase.</strong></p>
 
 ## Demo
