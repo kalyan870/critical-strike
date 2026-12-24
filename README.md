@@ -4,6 +4,8 @@
 
 <p align="center"><strong>Hosted game demo showcase with project notes and an architecture overview.</strong></p>
 
+> **Hosted demo status (checked 24 Dec 2026):** The public URL loaded a blank canvas during review, so a functioning game preview could not be confirmed. The repository description and local project files remain the source of truth until the hosted page renders.
+
 ## Demo
 
 The repository description lists a deployed demo: [Open Critical Strike](https://critical-strike.netlify.app/). Hosting availability can change.
