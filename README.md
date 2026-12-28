@@ -8,7 +8,7 @@
 <!-- live-demo:end -->
 
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fcritical-strike-181717?style=flat-square&logo=github)](https://github.com/kalyan870/critical-strike) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://critical-strike.netlify.app/)
+[![GitHub repository](https://img.shields.io/static/v1?label=GitHub&message=kalyan870%2Fcritical-strike&color=181717&style=flat-square&logo=github)](https://github.com/kalyan870/critical-strike) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://critical-strike.netlify.app/)
 
 <p align="center"><strong>Hosted game demo showcase with project notes and an architecture overview.</strong></p>
 
